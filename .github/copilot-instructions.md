@@ -32,7 +32,7 @@ This project demonstrates quantum-based route optimization using both classical 
 - `POST /api/optimize/` - Route optimization
 
 ## Running the Project
-1. **Backend**: `cd quantum-route-optimizer-backend && source venv/bin/activate && python manage.py runserver 8002`
+1. **Backend**: `cd quantum-route-optimizer-backend && source venv/bin/activate && python manage.py runserver 8000`
 2. **Frontend**: `cd quantum-route-optimizer-frontend && npm start`
 3. **Access**: Frontend at http://localhost:3000, Backend at http://localhost:8002
 
