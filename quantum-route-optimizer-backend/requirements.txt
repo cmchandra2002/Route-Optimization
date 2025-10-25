@@ -1,0 +1,10 @@
+Django>=3.2
+djangorestframework>=3.12
+django-cors-headers>=4.4.0
+qiskit>=0.44
+qiskit-optimization>=0.6
+qiskit-aer>=0.12
+qiskit-algorithms>=0.3.0
+ortools>=9.8
+numpy>=1.21
+scipy>=1.7
